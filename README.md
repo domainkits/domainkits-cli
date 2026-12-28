@@ -1,6 +1,6 @@
-[![Version](https://img.shields.io/github/v/tag/ABTdomain/domainkits-cli?style=flat-square&label=version)](https://github.com/ABTdomain/domainkits-cli/releases)
-[![Go](https://img.shields.io/github/go-mod/go-version/ABTdomain/domainkits-cli?style=flat-square&logo=go&logoColor=white)](go.mod)
-[![License](https://img.shields.io/github/license/ABTdomain/domainkits-cli?style=flat-square)](LICENSE.md)
+[![Version](https://img.shields.io/github/v/tag/domainkits/domainkits-cli?style=flat-square&label=version)](https://github.com/domainkits/domainkits-cli/releases)
+[![Go](https://img.shields.io/github/go-mod/go-version/domainkits/domainkits-cli?style=flat-square&logo=go&logoColor=white)](go.mod)
+[![License](https://img.shields.io/github/license/domainkits/domainkits-cli?style=flat-square)](LICENSE.md)
 
 # domainkits-cli
 
@@ -10,7 +10,7 @@ Command-line client for the [DomainKits](https://domainkits.com) domain data API
 
 It puts domain data in your terminal, so AI agents and scripts can work with it one command at a time: each command returns the data as the API sends it, and the exit code says how the call went. Pick the commands you need and chain them into your own workflow:
 
-- **Lifecycle**: [newly registered domains](https://github.com/ABTdomain/newly-registered-domains) as a search or as the daily list, [expired domains](https://github.com/ABTdomain/expired-domains) as a search or as an exported file, and deleted, aged, active and for-sale domains
+- **Lifecycle**: [newly registered domains](https://domainkits.com/search/nrds) as a search or as the daily list, [expired domains](https://domainkits.com/search/expired) as a search or as an exported file, and deleted, aged, active and for-sale domains
 - **Registration**: WHOIS data, the registrar, and what each EPP status code means
 - **DNS and hosting**: DNS records, the network behind an IP, and other domains on the same nameserver
 - **Certificates**: subdomains, certificates and newly seen hostnames from CT logs
@@ -49,10 +49,10 @@ Parameters for each command are in the [CLI guide](https://domainkits.com/dev/cl
 
 ## Install
 
-Download the archive for your platform from [Releases](https://github.com/ABTdomain/domainkits-cli/releases), or install with Go:
+Download the archive for your platform from [Releases](https://github.com/domainkits/domainkits-cli/releases), or install with Go:
 
 ```bash
-go install github.com/ABTdomain/domainkits-cli/cmd/dk@latest
+go install github.com/domainkits/domainkits-cli/cmd/dk@latest
 ```
 
 Set your key and run a command:
@@ -73,7 +73,7 @@ Sign up at [domainkits.com](https://domainkits.com/register) and create a key on
 
 ## Use it for
 
-### [Newly registered domains](https://github.com/ABTdomain/newly-registered-domains)
+### [Newly registered domains](https://domainkits.com/search/nrds)
 
 ```bash
 dk search nrds query=ai tld=com limit=20   # search by keyword
@@ -85,7 +85,7 @@ dk download tld=com type=domains_only      # pull the daily list
 <a href="https://www.youtube.com/watch?v=l5L919wRKOI">▶ Watch on YouTube: How to Find Newly Registered Domains From Your Terminal</a>
 </p>
 
-### [Expired domains](https://github.com/ABTdomain/expired-domains)
+### [Expired domains](https://domainkits.com/search/expired)
 
 ```bash
 dk search expired query=shop status=pending_delete age_min=10   # pending delete names with a long history
@@ -94,10 +94,10 @@ dk search expired tld=app status=redemption export=csv          # one TLD's rede
 
 ## Related
 
-- [ABTdomain/domainkits-mcp](https://github.com/ABTdomain/domainkits-mcp): hosted MCP server for domain data
-- [ABTdomain/domainkits-sdk-py](https://github.com/ABTdomain/domainkits-sdk-py): Python client for the DomainKits domain data API
-- [ABTdomain/domainkits-sdk-go](https://github.com/ABTdomain/domainkits-sdk-go): Go client for the DomainKits domain data API
-- [ABTdomain/domainkits-sdk-js](https://github.com/ABTdomain/domainkits-sdk-js): TypeScript client for the DomainKits domain data API
+- [domainkits/domainkits-mcp](https://github.com/domainkits/domainkits-mcp): hosted MCP server for domain data
+- [domainkits/domainkits-sdk-py](https://github.com/domainkits/domainkits-sdk-py): Python client for the DomainKits domain data API
+- [domainkits/domainkits-sdk-go](https://github.com/domainkits/domainkits-sdk-go): Go client for the DomainKits domain data API
+- [domainkits/domainkits-sdk-js](https://github.com/domainkits/domainkits-sdk-js): TypeScript client for the DomainKits domain data API
 
 ## Resources
 
